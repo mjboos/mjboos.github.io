@@ -1,5 +1,23 @@
 # Projects
 
+## Evaluating educational materials with LLM-as-judge
+
+How do you tell whether an LLM's output is any good when "good" is a pedagogical
+judgement rather than a string match? At FabAI I led the design and deployment of
+an LLM-as-judge system that scores lesson plans, storybooks and textbooks against
+rubrics built with education specialists.
+
+The useful result was methodological: framing criteria as binary checks with
+explicit fail conditions, rather than graded scales, reached 87% human–LLM
+agreement against a 91.8% human–human ceiling — consistent across GPT-5, Claude
+and Gemini. The rubrics and workflow are now used by external organisations to
+assess education technology.
+
+[Read the report](https://content-curation-report.netlify.app/) for the full
+methodology and results.
+
+---
+
 ## Deep auditory encoding with self-attention to predict brain activity
 
 [This library](https://github.com/mjboos/selfattention_audio) allows you to train a recurrent DNN (a GRU) and learn a self-attention mechanism that weighs hidden states - the resulting weighted tensor is used to predict brain activity (or whatever you choose as a target).

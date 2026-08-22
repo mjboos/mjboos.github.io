@@ -2,15 +2,50 @@
 
 [Download as PDF](_static/files/MoritzBoos_CV.pdf)
 
-Full-stack data scientist with 8+ years driving business impact through advanced
-statistical modelling and research. I specialise in uncovering hidden insights in
-complex data, building production data engineering systems, and translating
-technical findings into strategic decisions.
+Full-stack data scientist and data science lead with 11+ years across industry and
+research. I build and evaluate LLM systems end to end, from rubric design and
+benchmark methodology to deployed applications, and apply Bayesian and causal
+modelling to questions that shape company strategy. I have a track record of
+uncovering critical business issues, leading cross-organisational technical work,
+and growing data scientists.
 
 ## Experience
 
-### eyeo — Senior Data Scientist
-*June 2022 – March 2025*
+### FabAI
+*July 2025 – present*
+
+#### Head of Data Science
+*August 2026 – present*
+
+- Lead data scientist for the Quality Assurance Facility, FabAI's programme
+  evaluating frontier and small language models for education in low- and
+  middle-income countries.
+- Designed, with education experts, a benchmark suite testing whether LLMs can
+  generate reading material matched to a learner's phonics level, in English and
+  Kiswahili; tech lead for two of them, directing a five-person team across two
+  organisations.
+
+#### Senior Data Scientist
+*July 2025 – August 2026*
+
+- Led the design, implementation and deployment (GCP) of an LLM-as-judge system
+  scoring lesson plans, storybooks and textbooks against pedagogical rubrics. The
+  rubrics and workflow are now used by external organisations to assess education
+  technology.
+- Led rubric development with education specialists: binary criteria with fail
+  conditions reached 87% human–LLM agreement against a 91.8% human–human ceiling,
+  across GPT-5, Claude and Gemini.
+- Line-managed two data scientists: mentored one to a first-author publication,
+  and designed a GCP benchmarking pipeline, built by the other, that automated
+  previously manual model onboarding.
+- Introduced engineering rigour across the data science function: code review,
+  project standards, Jira, and a move back to GCP.
+
+### eyeo
+*March 2021 – March 2025*
+
+#### Staff Data Scientist
+*March 2024 – December 2024*
 
 - Uncovered a critical double-digit percentage user loss hidden by telemetry
   issues, directly impacting company strategy. Developed Bayesian hierarchical
@@ -23,6 +58,10 @@ technical findings into strategic decisions.
   causal inference. Aligned user metrics across three subsidiaries, creating the
   first unified view across programmatic advertising, browser, and B2B revenue
   streams.
+
+#### Senior Data Scientist
+*June 2022 – March 2024*
+
 - Designed an ML-powered monitoring system that increased problematic ad
   detection by 580% while reducing manual review by 90%, improving the
   experience for 250M users.
@@ -30,7 +69,7 @@ technical findings into strategic decisions.
   modern data practices and led training sessions on Airflow, functional data
   engineering, and Bayesian modelling.
 
-### eyeo — Data Scientist
+#### Data Scientist
 *March 2021 – May 2022*
 
 - Designed and productionised an ML model that increased problematic ad
@@ -55,17 +94,12 @@ technical findings into strategic decisions.
 - Developed an interpretable deep learning model linking audio data to brain
   activity, based on self-attention in recurrent neural networks.
 
-### University of Oldenburg — Part-time Research Data Scientist
-*February 2014 – May 2015*
-
-- Developed models and built software for analysing non-linearities in human
-  invasive neural recordings.
-
-### Self-employed — Research Data Scientist
+### Self-employed / University of Oldenburg — Research Data Scientist
 *November 2013 – November 2015*
 
-- Implemented statistical analyses for Medical School Hanover and the University
-  of Göttingen using Python and R.
+- Statistical analyses in Python and R for Medical School Hanover and the
+  University of Göttingen; modelling of non-linearities in human invasive neural
+  recordings at Oldenburg.
 
 ## Education
 
@@ -90,6 +124,9 @@ stakeholder management
 **Machine learning** — Deep learning, (non-)linear regression and classification,
 unsupervised learning
 
+**LLMs** — LLM-as-judge, evaluation and benchmark design, rubric development,
+structured output, multilingual evaluation
+
 **Software** — NumPy, Pandas, scikit-learn, PyTorch, Airflow, Docker, Google
 Cloud Platform, PyMC
 
@@ -97,27 +134,40 @@ Cloud Platform, PyMC
 
 See [Publications](publications.md) for the full list.
 
-- Boos, M., Lücke, J., & Rieger, J. W. (2021). Generalizable dimensions of human
+- Huti, M., Mackintosh, A., Waldock, A., Andrews, D., Lelièvre, M., Boos, M., et
+  al. (2026). [Visual Reasoning Benchmark: Evaluating Multimodal LLMs on
+  Classroom-Authentic Visual Problems from Primary
+  Education](https://arxiv.org/abs/2602.12196). *arXiv:2602.12196*.
+- Boos, M., Lücke, J., & Rieger, J. W. (2021). [Generalizable dimensions of human
   cortical auditory processing of speech in natural soundscapes: A data-driven
-  ultra high field fMRI approach. *NeuroImage*.
-- Boos, M., Seer, C., Lange, F., & Kopp, B. (2016). Probabilistic inference: task
+  ultra high field fMRI
+  approach](https://www.sciencedirect.com/science/article/pii/S1053811921003839).
+  *NeuroImage*.
+- Boos, M., Seer, C., Lange, F., & Kopp, B. (2016). [Probabilistic inference: task
   dependency and individual differences of probability weighting revealed by
-  hierarchical Bayesian modelling. *Frontiers in Psychology*.
+  hierarchical Bayesian
+  modelling](https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00755/full).
+  *Frontiers in Psychology*.
 
-## Open source
+## Selected work
 
 See [Projects](projects.md) for detail.
 
-- **Deep learning for auditory encoding** (2022) — Python library for
-  self-attention RNNs in neuroscience.
-- **Voxel-wise encoding** (2020) — Scalable encoding models for neuroimaging with
-  Docker.
-- **Contributions** to [Nilearn](https://nilearn.github.io) (neuroimaging ML) and
-  [skrub](https://skrub-data.org) (machine learning with dirty categorical data).
+- **[Evaluating educational materials with
+  LLM-as-judge](https://content-curation-report.netlify.app/)** (2026) — Rubric
+  methodology and results behind the FabAI evaluation pipeline.
+- **[Deep learning for auditory
+  encoding](https://github.com/mjboos/selfattention_audio)** (2022) — Python
+  library for self-attention RNNs in neuroscience.
+- **[Voxel-wise encoding](https://mjboos.github.io/voxelwiseencoding)** (2020) —
+  Scalable encoding models for neuroimaging with Docker.
+- **Contributions** to [Nilearn](https://github.com/nilearn/nilearn/)
+  (neuroimaging ML) and [skrub](https://github.com/skrub-data/skrub) (machine
+  learning with dirty categorical data).
 
 ## Extras
 
-- **Mentoring** — I mentor junior data scientists at the University of Sussex.
+- **Mentoring** — I mentored junior data scientists at the University of Sussex.
 - **Academic exchange grant (2019)** — Awarded for developing a deep learning
   model for automatic speech recognition incorporating neuronal data.
 - **Communication** — I have presented my work at five conferences.

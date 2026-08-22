@@ -1,19 +1,57 @@
 # About Me
 
-I'm a data scientist based in Brighton, UK, with 8+ years spread across industry
-and research. My work sits where statistical modelling meets the messy reality of
-production data: Bayesian hierarchical models, causal inference with DAGs, and the
-pipelines and data-quality standards that keep any of it trustworthy.
+I work on rigorous evaluation of LLM systems — benchmark design, rubric
+methodology, LLM-as-judge pipelines, and the AI engineering that gets them into
+production. I'm based in Brighton, UK, and I head data science at FabAI.
 
-Most recently I spent four years at [eyeo](https://eyeo.com), latterly as Senior
-Data Scientist. The work I'm proudest of there started as a data-quality
-investigation: telemetry problems were masking a double-digit percentage user
-loss, and building Bayesian hierarchical models to interpolate the missing data
-turned an unusable dataset back into something we could forecast from. That
-finding ended up shaping company strategy. Alongside it I became the go-to person
-for retention and revenue analysis, presenting to C-level executives, and designed
-an ML-powered ad monitoring system that raised problematic-ad detection by 580%
-while cutting manual review by 90%, for a user base of around 250 million.
+Most evaluation I encounter is either a leaderboard number with no error bars or a
+vibes check dressed up as a metric. What interests me is the harder version:
+evaluation measured against a human agreement ceiling, reproducible across model
+families, and explicit about where it stops being reliable. That concern is really
+a statistical one, and it's where 11+ years of machine learning and Bayesian
+statistics turns out to be the useful background rather than a previous career.
+
+## What I'm working on now
+
+At FabAI I lead data science for the Quality Assurance Facility, a programme
+evaluating frontier and small language models for education in low- and
+middle-income countries.
+
+Most of my time goes to a question that turns out to be surprisingly hard: how do
+you tell whether an LLM's output is actually any good, when "good" is a
+pedagogical judgement rather than a string match? I led the design and deployment
+of an LLM-as-judge system that scores lesson plans, storybooks and textbooks
+against rubrics built with education specialists. The interesting result was
+methodological — framing criteria as binary checks with explicit fail conditions,
+rather than graded scales, got us to 87% human–LLM agreement against a 91.8%
+human–human ceiling, consistent across GPT-5, Claude and Gemini. Measuring against
+that ceiling is the part I'd argue for: 87% means little on its own, but 87
+against 91.8 says the remaining gap is mostly the same ambiguity human raters
+disagree about, not model error. The
+rubrics and workflow are now used by external organisations to assess education
+technology.
+
+More recently I've been designing a benchmark suite with education experts to test
+whether models can generate reading material matched to a learner's phonics level,
+in English and Kiswahili — multilingual evaluation where the constraint isn't
+fluency but controlled difficulty. I'm tech lead for two of those benchmarks,
+directing a five-person team across two organisations.
+
+Alongside the modelling I've spent a lot of effort on engineering rigour: code
+review, project standards, and a benchmarking pipeline on GCP that automated what
+used to be manual model onboarding.
+
+## Machine learning and statistics background
+
+I spent four years at [eyeo](https://eyeo.com), finishing as Staff Data Scientist.
+The work I'm proudest of there started as a data-quality investigation: telemetry
+problems were masking a double-digit percentage user loss, and building Bayesian
+hierarchical models to interpolate the missing data turned an unusable dataset
+back into something we could forecast from. That finding ended up shaping company
+strategy. I also became the go-to person for retention and revenue analysis,
+presenting to C-level executives, and designed an ML-powered ad monitoring system
+that raised problematic-ad detection by 580% while cutting manual review by 90%,
+for a user base of around 250 million.
 
 Before industry I was a researcher at the University of Oldenburg and a visiting
 researcher at Columbia University, working on the neural basis of speech
@@ -25,6 +63,8 @@ then moved to industry rather than finishing the write-up.
 
 ## What I work with
 
+- **LLMs** — LLM-as-judge, evaluation and benchmark design, rubric development,
+  structured output, multilingual evaluation
 - **Statistics** — Bayesian and frequentist modelling, causal inference, DAGs, MRP
 - **Machine learning** — deep learning, linear and non-linear regression and
   classification, unsupervised learning
@@ -33,14 +73,15 @@ then moved to industry rather than finishing the write-up.
 
 ## Beyond the day job
 
-I mentor junior data scientists at the University of Sussex, and previously
-supervised five Master's research projects in Oldenburg. I contribute to open
-source — mostly [Nilearn](https://nilearn.github.io) for neuroimaging ML and
-[skrub](https://skrub-data.org) for machine learning on dirty categorical data —
-and I've released a couple of my own libraries, which you can find under
-[Projects](projects.md). I've presented my work at five conferences, and in 2019
-won an academic exchange grant to develop a speech recognition model informed by
-neuronal data.
+I've mentored junior data scientists at the University of Sussex, line-managed two
+data scientists at FabAI — mentoring one through to a first-author publication —
+and supervised five Master's research projects in Oldenburg. I contribute to open
+source, mostly [Nilearn](https://github.com/nilearn/nilearn/) for neuroimaging ML
+and [skrub](https://github.com/skrub-data/skrub) for machine learning on dirty
+categorical data, and I've released a couple of my own libraries, which you can
+find under [Projects](projects.md). I've presented my work at five conferences,
+and in 2019 won an academic exchange grant to develop a speech recognition model
+informed by neuronal data.
 
 ## Contact
 

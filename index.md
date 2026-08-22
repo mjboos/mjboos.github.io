@@ -8,15 +8,18 @@ sd_hide_title: true
   <img class="hero__photo" src="_static/profile.jpg" alt="Moritz Boos" width="400" height="400" />
   <div class="hero__text">
     <h1 class="hero__name">Moritz Boos</h1>
-    <p class="hero__tagline">Data scientist &middot; Bayesian modelling &amp; causal inference &middot; Brighton, UK</p>
+    <p class="hero__tagline">Head of Data Science at FabAI &middot; LLM evaluation, benchmarks &amp; AI engineering &middot; Brighton, UK</p>
     <p class="hero__blurb">
-      Full-stack data scientist with 8+ years of turning messy data into decisions
-      &mdash; most recently as Senior Data Scientist at
-      <a href="https://eyeo.com">eyeo</a>, where I built Bayesian hierarchical
-      models, causal analyses, and the data pipelines behind them. Before industry
-      I spent five years as a computational cognitive neuroscientist, using machine
-      learning to study how the brain processes speech. I still add a probabilistic
-      twist to most things I build.
+      I build and evaluate LLM systems end to end &mdash; rubric design, benchmark
+      methodology, LLM-as-judge pipelines, and the engineering that puts them in
+      production. I currently head data science at FabAI, where we evaluate
+      frontier and small language models for education in low- and middle-income
+      countries. What I care about is evaluation that actually holds up: measured
+      against human agreement ceilings, reproducible across model families, and
+      honest about where models break. Underneath it is 11+ years of machine
+      learning and Bayesian statistics &mdash; four years at
+      <a href="https://eyeo.com">eyeo</a> on hierarchical models and causal
+      inference, and five as a computational cognitive neuroscientist.
     </p>
     <p class="hero__links">
       <a href="about.html">About</a>
@@ -44,14 +47,14 @@ Posts and snippets on Python, machine learning, and neuroscience
 :link: publications
 :link-type: doc
 
-Academic publications and preprints
+Benchmark papers and academic publications
 :::
 
 :::{grid-item-card} Projects
 :link: projects
 :link-type: doc
 
-Open source projects and tools
+LLM evaluation, benchmarks, and open source libraries
 :::
 
 ::::
