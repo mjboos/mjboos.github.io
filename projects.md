@@ -7,7 +7,7 @@ It also contains many variations of this model type (shared attention between ta
 
 The general idea is captured in this figure:
 
-<img src="https://mjboos.github.io/images/gru_attention_model.png" alt="attention model" width="800"/>
+![Schematic of the GRU self-attention encoding model](images/gru_attention_model.png)
 
 Read more in [this blogpost](blog/2022/deep-auditory-encoding-attention)!
 
@@ -17,7 +17,7 @@ Read more in [this blogpost](blog/2022/deep-auditory-encoding-attention)!
 
 The [voxel-wise encoding BIDS app](https://mjboos.github.io/voxelwiseencoding) is a suite of Python tools for preprocessing fMRI and stimulus data, temporally aligning them, creating a lagged stimulus representation and training and validating voxel-wise encoding models using Ridge regression with hyperparameter search. If you don't want to bother with a full Python installation, or want to run your analyses on a HPC cluster, you can easily use a Docker image for a smooth and reproducible workflow.
 
-<img src='https://raw.githubusercontent.com/mjboos/voxelwiseencoding/master/scheme_BIDS_encoding.png'>
+![Schematic of the voxel-wise encoding BIDS app workflow](images/scheme_BIDS_encoding.png)
 
 See [this blogpost](blog/2020/voxelwise-encoding-bids.ipynb) to learn more!
 
@@ -28,3 +28,15 @@ See [this blogpost](blog/2020/voxelwise-encoding-bids.ipynb) to learn more!
 This was my first Kaggle challenge that I took seriously and I managed to get into the top 3% (119th place out of 4550 teams) - nothing to brag about, but a great learning experience nonetheless.
 
 You can find the repository with all code for preprocessing the text data, training various models, doing hyperparameter search for various models, doing rigorous cross-validation and creating out-of-sample predictions that can be used for ensembling [here](https://github.com/mjboos/jigsaw).
+
+---
+
+## Open source contributions
+
+Alongside my own libraries I contribute to packages in the scientific Python
+ecosystem:
+
+- **[Nilearn](https://nilearn.github.io)** — machine learning for neuroimaging.
+- **[skrub](https://skrub-data.org)** — machine learning with dirty categorical
+  data, including the fuzzy-matching tools I wrote about in
+  [this post](blog/2021/unsupervised-typo-finder.md).
