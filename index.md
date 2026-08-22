@@ -24,6 +24,7 @@ sd_hide_title: true
     </p>
     <p class="hero__links">
       <a href="cv.html">CV</a>
+      <a href="mailto:moritz.boos@gmail.com">Email</a>
       <a href="https://github.com/mjboos">GitHub</a>
       <a href="https://scholar.google.de/citations?user=iMjcWsAAAAAJ">Google Scholar</a>
       <a href="https://www.linkedin.com/in/moritz-boos-26b6021a5">LinkedIn</a>
