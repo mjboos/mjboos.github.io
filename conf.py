@@ -98,7 +98,9 @@ html_theme_options = {
 
 # -- ABlog options -----------------------------------------------------------
 blog_title = "Moritz Boos"
-blog_path = "blog"
+# ablog generates its own "All Posts" page at blog_path. Leaving this as "blog"
+# made it overwrite the built blog.md, so that page's content never rendered.
+blog_path = "posts"
 blog_post_pattern = "blog/*/*"
 blog_baseurl = "https://mjboos.github.io"
 fontawesome_included = True
