@@ -101,7 +101,6 @@ The built site will be in `_build/html/`.
 ├── uv.lock            # Lockfile for reproducible builds
 ├── .python-version    # Python version specification
 ├── index.md           # Homepage
-├── about.md           # About page
 ├── blog.md            # Blog index
 ├── publications.md    # Publications list
 ├── projects.md        # Projects list

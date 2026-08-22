@@ -23,7 +23,6 @@ sd_hide_title: true
       interpretable, and statistically sound.
     </p>
     <p class="hero__links">
-      <a href="about.html">About</a>
       <a href="cv.html">CV</a>
       <a href="https://github.com/mjboos">GitHub</a>
       <a href="https://scholar.google.de/citations?user=iMjcWsAAAAAJ">Google Scholar</a>
@@ -78,5 +77,4 @@ blog
 publications
 projects
 cv
-about
 ```
