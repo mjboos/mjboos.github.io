@@ -1,48 +1,74 @@
+---
+sd_hide_title: true
+---
+
 # Moritz Boos
 
-Data Scientist and former Cognitive Computational Neuroscientist
-
-I'm a data scientist and former computational cognitive neuroscientist. I'm interested in various kinds of machine learning applications but have focused mostly on natural language processing and speech recognition. I've also worked on Bayesian hierarchical models in a scientific context and am always keen to add a probabilistic twist to whatever I'm working on.
-
-During my PhD I used machine learning to understand speech processing in the brain better; specifically, I focused on the potential of probabilistic unsupervised learning and interpretable deep neural networks to predict brain activity.
-
----
+<div class="hero">
+  <img class="hero__photo" src="_static/profile.jpg" alt="Moritz Boos" width="400" height="400" />
+  <div class="hero__text">
+    <h1 class="hero__name">Moritz Boos</h1>
+    <p class="hero__tagline">Head of Data Science at Fab AI &middot; London, UK</p>
+    <p class="hero__lede">I build and evaluate LLM and machine-learning systems.</p>
+    <p class="hero__blurb">
+      At Fab AI, I lead individual data science projects evaluating language models
+      for education in low- and middle-income countries, working on benchmark
+      design, rubric methodology, LLM-as-judge systems, and the engineering needed
+      to run them in production.
+    </p>
+    <p class="hero__blurb">
+      My background is in Bayesian statistics, causal inference, deep learning, and
+      computational cognitive neuroscience. I use that background to treat LLM
+      evaluation as a measurement problem: designing evaluations that are reliable,
+      interpretable, and statistically sound.
+    </p>
+    <p class="hero__links">
+      <a href="cv.html">CV</a>
+      <a href="mailto:moritz.boos@gmail.com">Email</a>
+      <a href="https://github.com/mjboos">GitHub</a>
+      <a href="https://scholar.google.de/citations?user=iMjcWsAAAAAJ">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/moritz-boos-26b6021a5">LinkedIn</a>
+    </p>
+  </div>
+</div>
 
 ## Quick Links
 
 ::::{grid} 1 2 2 3
-:gutter: 2
+:gutter: 3
 
 :::{grid-item-card} Blog
 :link: blog
 :link-type: doc
 
-Recent posts and snippets about Python, machine learning, and neuroscience
+Posts and snippets on Python, machine learning, and neuroscience
 :::
 
 :::{grid-item-card} Publications
 :link: publications
 :link-type: doc
 
-Academic publications and preprints
+Benchmark papers and academic publications
 :::
 
 :::{grid-item-card} Projects
 :link: projects
 :link-type: doc
 
-Open source projects and tools
+LLM evaluation, benchmarks, and open source libraries
 :::
 
 ::::
 
----
-
 ## Recent Posts
 
-```{postlist} 3
-:excerpts:
+```{postlist} 5
+:date: "%d %B %Y"
+:format: "{date} — {title}"
+:list-style: none
 ```
+
+[Browse all posts →](blog.md)
 
 ```{toctree}
 :hidden:
@@ -51,5 +77,5 @@ Open source projects and tools
 blog
 publications
 projects
-about
+cv
 ```

@@ -21,7 +21,7 @@ It also contains many variations of this model type (shared attention between ta
 
 The general idea is captured in this figure:
 
-<img src="https://mjboos.github.io/images/gru_attention_model.png" alt="attention model" width="800"/>
+![Schematic of the GRU self-attention encoding model](/images/gru_attention_model.png)
 
 We start with a spectrogram (bottom image) of an auditory stimulus and want to predict a given time point in the neural signal (right image, the time point is marked with a cross). In this case, we want to use the spectrogram of the past 500ms of the auditory stimulus (the spectrogram extends from -500 ms to 0 ms) to predict the current time point in the neural signal (the cross is located at 0 ms).
 
@@ -157,7 +157,7 @@ def make_video_for_samples(attentions, features, vmin=None, vmax=None, interval=
 anim = make_video_for_samples(attention[170:270], test_data.features[170:270])
 ```
 
-<img src="https://mjboos.github.io/images/animation.gif" alt="example animated attention" width="800"/>
+![Animated attention weights over a spectrogram](/images/animation.gif)
 
 ## What could this look like in your data?
 
