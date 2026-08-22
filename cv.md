@@ -11,13 +11,13 @@ and growing data scientists.
 
 ## Experience
 
-### FabAI
+### Fab AI
 *July 2025 – present*
 
 #### Head of Data Science
 *August 2026 – present*
 
-- Lead data scientist for the Quality Assurance Facility, FabAI's programme
+- Lead data scientist for the Quality Assurance Facility, Fab AI's programme
   evaluating frontier and small language models for education in low- and
   middle-income countries.
 - Designed, with education experts, a benchmark suite testing whether LLMs can
@@ -155,7 +155,7 @@ See [Projects](projects.md) for detail.
 
 - **[Evaluating educational materials with
   LLM-as-judge](https://content-curation-report.netlify.app/)** (2026) — Rubric
-  methodology and results behind the FabAI evaluation pipeline.
+  methodology and results behind the Fab AI evaluation pipeline.
 - **[Deep learning for auditory
   encoding](https://github.com/mjboos/selfattention_audio)** (2022) — Python
   library for self-attention RNNs in neuroscience.

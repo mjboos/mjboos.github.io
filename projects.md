@@ -3,7 +3,7 @@
 ## Evaluating educational materials with LLM-as-judge
 
 How do you tell whether an LLM's output is any good when "good" is a pedagogical
-judgement rather than a string match? At FabAI I led the design and deployment of
+judgement rather than a string match? At Fab AI I led the design and deployment of
 an LLM-as-judge system that scores lesson plans, storybooks and textbooks against
 rubrics built with education specialists.
 

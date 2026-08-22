@@ -8,10 +8,10 @@ sd_hide_title: true
   <img class="hero__photo" src="_static/profile.jpg" alt="Moritz Boos" width="400" height="400" />
   <div class="hero__text">
     <h1 class="hero__name">Moritz Boos</h1>
-    <p class="hero__tagline">Head of Data Science at FabAI &middot; London, UK</p>
+    <p class="hero__tagline">Head of Data Science at Fab AI &middot; London, UK</p>
     <p class="hero__lede">I build and evaluate LLM and machine-learning systems.</p>
     <p class="hero__blurb">
-      At FabAI, I lead individual data science projects evaluating language models
+      At Fab AI, I lead individual data science projects evaluating language models
       for education in low- and middle-income countries, working on benchmark
       design, rubric methodology, LLM-as-judge systems, and the engineering needed
       to run them in production.

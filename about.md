@@ -1,24 +1,21 @@
 # About Me
 
-I'm based in London, UK, and I head data science at FabAI. My work runs along
-two tracks of roughly equal weight.
+I build and evaluate LLM and machine-learning systems. I'm based in London and
+head data science at Fab AI.
 
-One is rigorous evaluation of LLM systems: benchmark design, rubric methodology,
-LLM-as-judge pipelines, and the AI engineering that gets them into production. The
-other is machine learning and Bayesian statistics: hierarchical models, causal
-inference with DAGs, deep learning, and the data engineering that keeps any of it
-trustworthy.
-
-They aren't separate skills. Most evaluation I encounter is either a leaderboard
-number with no error bars or a vibes check dressed up as a metric. The harder
-version — measured against a human agreement ceiling, reproducible across model
-families, explicit about where it stops being reliable — is a measurement problem
-before it is an LLM problem. Eleven years of doing statistics on noisy data is
-what makes that version tractable.
+Evaluation is the part I find most interesting, and the part I think is most often
+done badly. Most of what I come across is either a leaderboard number with no error
+bars or a vibes check dressed up as a metric, and neither tells you whether a
+system is fit to deploy. My background is in Bayesian statistics, causal inference,
+deep learning, and computational cognitive neuroscience, and I use it to treat LLM
+evaluation as a measurement problem: designing evaluations that are reliable,
+interpretable, and statistically sound. In practice that means asking what the
+ceiling on agreement actually is, how much of a score is signal, and where a metric
+stops being trustworthy.
 
 ## What I'm working on now
 
-At FabAI I lead data science for the Quality Assurance Facility, a programme
+At Fab AI I lead data science for the Quality Assurance Facility, a programme
 evaluating frontier and small language models for education in low- and
 middle-income countries.
 
@@ -32,9 +29,8 @@ rather than graded scales, got us to 87% human–LLM agreement against a 91.8%
 human–human ceiling, consistent across GPT-5, Claude and Gemini. Measuring against
 that ceiling is the part I'd argue for: 87% means little on its own, but 87
 against 91.8 says the remaining gap is mostly the same ambiguity human raters
-disagree about, not model error. The
-rubrics and workflow are now used by external organisations to assess education
-technology.
+disagree about, not model error. The rubrics and workflow are now used by
+external organisations to assess education technology.
 
 More recently I've been designing a benchmark suite with education experts to test
 whether models can generate reading material matched to a learner's phonics level,
@@ -79,7 +75,7 @@ then moved to industry rather than finishing the write-up.
 ## Beyond the day job
 
 I've mentored junior data scientists at the University of Sussex, line-managed two
-data scientists at FabAI — mentoring one through to a first-author publication —
+data scientists at Fab AI — mentoring one through to a first-author publication —
 and supervised five Master's research projects in Oldenburg. I contribute to open
 source, mostly [Nilearn](https://github.com/nilearn/nilearn/) for neuroimaging ML
 and [skrub](https://github.com/skrub-data/skrub) for machine learning on dirty
