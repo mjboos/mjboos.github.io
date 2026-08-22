@@ -56,6 +56,12 @@ div.highlight {
     color: var(--pst-color-text-muted);
 }
 
+.hero__lede {
+    margin: 0 0 1rem;
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
 .hero__blurb {
     margin: 0 0 1rem;
 }
