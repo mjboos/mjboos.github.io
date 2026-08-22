@@ -1,15 +1,20 @@
 # About Me
 
-I work on rigorous evaluation of LLM systems — benchmark design, rubric
-methodology, LLM-as-judge pipelines, and the AI engineering that gets them into
-production. I'm based in Brighton, UK, and I head data science at FabAI.
+I'm based in Brighton, UK, and I head data science at FabAI. My work runs along
+two tracks of roughly equal weight.
 
-Most evaluation I encounter is either a leaderboard number with no error bars or a
-vibes check dressed up as a metric. What interests me is the harder version:
-evaluation measured against a human agreement ceiling, reproducible across model
-families, and explicit about where it stops being reliable. That concern is really
-a statistical one, and it's where 11+ years of machine learning and Bayesian
-statistics turns out to be the useful background rather than a previous career.
+One is rigorous evaluation of LLM systems: benchmark design, rubric methodology,
+LLM-as-judge pipelines, and the AI engineering that gets them into production. The
+other is machine learning and Bayesian statistics: hierarchical models, causal
+inference with DAGs, deep learning, and the data engineering that keeps any of it
+trustworthy.
+
+They aren't separate skills. Most evaluation I encounter is either a leaderboard
+number with no error bars or a vibes check dressed up as a metric. The harder
+version — measured against a human agreement ceiling, reproducible across model
+families, explicit about where it stops being reliable — is a measurement problem
+before it is an LLM problem. Eleven years of doing statistics on noisy data is
+what makes that version tractable.
 
 ## What I'm working on now
 
@@ -41,7 +46,7 @@ Alongside the modelling I've spent a lot of effort on engineering rigour: code
 review, project standards, and a benchmarking pipeline on GCP that automated what
 used to be manual model onboarding.
 
-## Machine learning and statistics background
+## Machine learning and statistics
 
 I spent four years at [eyeo](https://eyeo.com), finishing as Staff Data Scientist.
 The work I'm proudest of there started as a data-quality investigation: telemetry
