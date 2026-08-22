@@ -2,12 +2,14 @@
 
 [Download as PDF](_static/files/MoritzBoos_CV.pdf)
 
-Full-stack data scientist and data science lead with 11+ years across industry and
-research. I build and evaluate LLM systems end to end, from rubric design and
-benchmark methodology to deployed applications, and apply Bayesian and causal
-modelling to questions that shape company strategy. I have a track record of
-uncovering critical business issues, leading cross-organisational technical work,
-and growing data scientists.
+Data scientist and data science lead with 11+ years across industry and research.
+I build and evaluate LLM and machine-learning systems end to end, from benchmark
+design, rubric methodology and LLM-as-judge to the engineering needed to run them
+in production. A background in Bayesian statistics, causal inference and
+computational cognitive neuroscience informs an approach to LLM evaluation as a
+measurement problem: building evaluations that are reliable, interpretable and
+statistically sound. I have a track record of uncovering business-critical issues,
+leading cross-organisational technical work, and developing data scientists.
 
 ## Experience
 
@@ -45,7 +47,7 @@ and growing data scientists.
 *March 2021 – March 2025*
 
 #### Staff Data Scientist
-*March 2024 – December 2024*
+*March 2024 – March 2025*
 
 - Uncovered a critical double-digit percentage user loss hidden by telemetry
   issues, directly impacting company strategy. Developed Bayesian hierarchical
