@@ -8,7 +8,7 @@ sd_hide_title: true
   <img class="hero__photo" src="_static/profile.jpg" alt="Moritz Boos" width="400" height="400" />
   <div class="hero__text">
     <h1 class="hero__name">Moritz Boos</h1>
-    <p class="hero__tagline">Head of Data Science at FabAI &middot; LLM evaluation &amp; benchmarks &middot; machine learning &amp; Bayesian statistics &middot; Brighton, UK</p>
+    <p class="hero__tagline">Head of Data Science at FabAI &middot; LLM evaluation &amp; benchmarks &middot; machine learning &amp; Bayesian statistics &middot; London, UK</p>
     <p class="hero__blurb">
       I work on two things, and they turn out to be the same thing. One is rigorous
       evaluation of LLM systems &mdash; benchmark design, rubric methodology,

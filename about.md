@@ -1,6 +1,6 @@
 # About Me
 
-I'm based in Brighton, UK, and I head data science at FabAI. My work runs along
+I'm based in London, UK, and I head data science at FabAI. My work runs along
 two tracks of roughly equal weight.
 
 One is rigorous evaluation of LLM systems: benchmark design, rubric methodology,
