@@ -8,8 +8,9 @@ design, rubric methodology and LLM-as-judge to the engineering needed to run the
 in production. A background in Bayesian statistics, causal inference and
 computational cognitive neuroscience informs an approach to LLM evaluation as a
 measurement problem: building evaluations that are reliable, interpretable and
-statistically sound. I have a track record of uncovering business-critical issues,
-leading cross-organisational technical work, and developing data scientists.
+statistically sound. I have a track record of solving business-critical measurement
+problems, leading cross-organisational technical work, and developing data
+scientists.
 
 ## Experience
 
@@ -49,10 +50,9 @@ leading cross-organisational technical work, and developing data scientists.
 #### Staff Data Scientist
 *March 2024 – March 2025*
 
-- Uncovered a critical double-digit percentage user loss hidden by telemetry
-  issues, directly impacting company strategy. Developed Bayesian hierarchical
-  models to interpolate missing data, enabling accurate forecasting despite
-  severe data quality issues.
+- Developed Bayesian hierarchical models to reconstruct incomplete user metrics
+  and improve forecasting, informing company strategy despite significant
+  data-quality limitations.
 - Became the go-to data scientist for user retention and revenue analysis,
   presenting directly to C-level executives. Built causal models using DAGs to
   quantify the impact of retention initiatives.
