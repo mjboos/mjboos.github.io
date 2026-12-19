@@ -36,8 +36,6 @@ sd_hide_title: true
 
 % TODO(Moritz): confirm you are an author on the best-paper paper; delete the
 % first item if not.
-% TODO(Moritz): add the AI-powered Education meetup talk once you have its
-% title and date.
 
 :::{container} news
 - **Dec 2026** — Our paper with IDinsight, *From Linguistic Knowledge to

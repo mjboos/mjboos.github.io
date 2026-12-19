@@ -186,8 +186,6 @@ See [Projects](projects.md) for detail.
 
 % TODO(Moritz): confirm you are an author on the best-paper paper; delete the
 % best-paper line if not.
-% TODO(Moritz): replace the "five conferences" line with titled talks, starting
-% with the AI-powered Education meetup talk on Fab AI's quality-assurance stack.
 
 - **Best paper (2026)** — GlobalSouthAI workshop at NeurIPS 2026, for *From
   Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili
