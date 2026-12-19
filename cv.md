@@ -136,16 +136,28 @@ Cloud Platform, PyMC
 
 See [Publications](publications.md) for the full list.
 
-- Huti, M., Mackintosh, A., Waldock, A., Andrews, D., Lelièvre, M., Boos, M., et
+- **Boos, M.**\*, You, S.\*, Vasselli, J., Dodge, E., Mwangi, E.\*, et al.
+  (2026). [The Decodability Assessment Benchmark: Can Language Models Identify
+  the Words a Learner Cannot Yet Read?](https://arxiv.org/abs/2612.11601)
+  *arXiv:2612.11601*. \*Equal contribution.
+- Lelièvre, M., Mackintosh, A., Andrews, D., Murray, T., **Boos, M.**, & Garrod,
+  O. G. B. (2026). [The Linguistic Knowledge Benchmark: Do Language Models Know
+  the Foundations of Early-Grade Literacy?](https://arxiv.org/abs/2611.34823)
+  *arXiv:2611.34823*.
+- Garrod, O. G. B., Ince, R. A. A., Liu, M., Huti, M., **Boos, M.**, et al.
+  (2026). [Edu-QuRating: Multi-Dimensional Educational Data Curation with
+  Distilled Pairwise Judgements](https://arxiv.org/abs/2609.09425).
+  *arXiv:2609.09425*.
+- Huti, M., Mackintosh, A., Waldock, A., Andrews, D., Lelièvre, M., **Boos, M.**, et
   al. (2026). [Visual Reasoning Benchmark: Evaluating Multimodal LLMs on
   Classroom-Authentic Visual Problems from Primary
   Education](https://arxiv.org/abs/2602.12196). *arXiv:2602.12196*.
-- Boos, M., Lücke, J., & Rieger, J. W. (2021). [Generalizable dimensions of human
+- **Boos, M.**, Lücke, J., & Rieger, J. W. (2021). [Generalizable dimensions of human
   cortical auditory processing of speech in natural soundscapes: A data-driven
   ultra high field fMRI
   approach](https://www.sciencedirect.com/science/article/pii/S1053811921003839).
   *NeuroImage*.
-- Boos, M., Seer, C., Lange, F., & Kopp, B. (2016). [Probabilistic inference: task
+- **Boos, M.**, Seer, C., Lange, F., & Kopp, B. (2016). [Probabilistic inference: task
   dependency and individual differences of probability weighting revealed by
   hierarchical Bayesian
   modelling](https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00755/full).
@@ -155,6 +167,9 @@ See [Publications](publications.md) for the full list.
 
 See [Projects](projects.md) for detail.
 
+- **[Benchmarks for early-grade literacy](projects.md)** (2026) — A ladder of
+  benchmarks, in English and Kiswahili, testing whether LLMs can write decodable
+  text for early readers; built with IDinsight.
 - **[Evaluating educational materials with
   LLM-as-judge](https://content-curation-report.netlify.app/)** (2026) — Rubric
   methodology and results behind the Fab AI evaluation pipeline.
@@ -169,6 +184,12 @@ See [Projects](projects.md) for detail.
 
 ## Extras
 
+% TODO(Moritz): confirm you are an author on the best-paper paper; delete the
+% best-paper line if not.
+
+- **Best paper (2026)** — GlobalSouthAI workshop at NeurIPS 2026, for *From
+  Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili
+  Literacy*, with IDinsight.
 - **Mentoring** — I mentored junior data scientists at the University of Sussex.
 - **Academic exchange grant (2019)** — Awarded for developing a deep learning
   model for automatic speech recognition incorporating neuronal data.
