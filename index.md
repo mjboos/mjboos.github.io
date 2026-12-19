@@ -32,6 +32,32 @@ sd_hide_title: true
   </div>
 </div>
 
+## News
+
+% TODO(Moritz): confirm you are an author on the best-paper paper; delete the
+% first item if not.
+% TODO(Moritz): add the AI-powered Education meetup talk once you have its
+% title and date.
+
+:::{container} news
+- **Dec 2026** — Our paper with IDinsight, *From Linguistic Knowledge to
+  Decodable Text: A Benchmark Ladder for Kiswahili Literacy*, won best paper at
+  the GlobalSouthAI workshop at NeurIPS 2026.
+- **Dec 2026** — New preprint (joint first author):
+  [The Decodability Assessment Benchmark](https://arxiv.org/abs/2612.11601),
+  with IDinsight.
+- **Nov 2026** — New preprint:
+  [The Linguistic Knowledge Benchmark](https://arxiv.org/abs/2611.34823), the
+  first rung of our early-grade literacy benchmarks in English and Kiswahili.
+- **Sep 2026** — New preprint: [Edu-QuRating](https://arxiv.org/abs/2609.09425),
+  multi-dimensional curation of educational data.
+- **Aug 2026** — Started as Head of Data Science at
+  [Fab AI](https://www.fab-ai.org/aboutus/our-team).
+- **Feb 2026** — New preprint:
+  [Visual Reasoning Benchmark](https://arxiv.org/abs/2602.12196), on multimodal
+  LLMs and primary-school visual problems.
+:::
+
 ## Quick Links
 
 ::::{grid} 1 2 2 3

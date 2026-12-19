@@ -97,6 +97,18 @@ div.highlight {
     }
 }
 
+/* --- News list ----------------------------------------------------------- */
+
+/* Same treatment as the post list below: no bullets, a little air. */
+.news ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.news li {
+    margin-bottom: 0.6rem;
+}
+
 /* --- Post lists ---------------------------------------------------------- */
 
 /* The homepage list is titles + dates only, so give the rows some air. */
