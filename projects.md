@@ -2,32 +2,27 @@
 
 ## At Fab AI
 
-### Benchmarks for early-grade literacy in English and Kiswahili
+### Benchmarking LLMs on early-grade literacy in English and Kiswahili
 
-Children learning to read need decodable text: passages that use only the
-letter-sounds they have been taught so far. In Kiswahili and many other languages
-of low- and middle-income countries such text is scarce, and language models could
-help write it, if they can be trusted to. With IDinsight and Kiswahili literacy
-experts, and grounded in Kenya's Tusome curriculum, we built a ladder of three
-benchmarks: does the model know the language, can it tell which words a given
-learner cannot yet decode, and can it write decodable text. Separate benchmarks
-show developers which skill fails rather than one aggregate score. I was tech lead
-for two of them.
+Children learning to read need decodable text, which uses only the letter-sounds
+they have been taught so far. It is scarce in Kiswahili and many other languages
+used in low- and middle-income countries, and LLMs could help to write it. At Fab AI, working with IDinsight and education experts, we designed
+three benchmarks testing whether they can: does a model know the language, can it
+tell which words a given learner cannot yet read, and can it generate decodable
+text itself. I was tech lead for two of them.
 
-The results show a deployment gap. On decodability, top cloud models score 94–99
-(adjusted balanced accuracy) in both languages, while models small enough for a
-phone or tablet reach at most 35 in English and 43 in Kiswahili, and those are the
-models that can run where decodable text is most needed.
-% TODO(Moritz): confirm you are an author on the best-paper paper; delete the
-% next sentence if not.
-The paper describing the full ladder won best paper at the GlobalSouthAI workshop
-at NeurIPS 2026.
+Testing these skills separately shows where a model fails. On decodability, the
+best cloud models score 94–99 in both languages (adjusted balanced accuracy),
+while models small enough to run on a phone or tablet reach at most 35 in English
+and 43 in Kiswahili — and those are the most practical ones for low-resource
+classrooms. Our paper on the full set of benchmarks won best paper at the
+[GlobalSouthAI workshop](https://neurips.cc/virtual/2026/affinity-event/137769) at NeurIPS 2026.
 
-[Linguistic Knowledge Benchmark](https://arxiv.org/abs/2611.34823) |
-[Decodability Assessment Benchmark](https://arxiv.org/abs/2612.11601) |
-[Try the decodability checker](https://decodability-checker.idinsight.io/) |
-[Code](https://github.com/Fab-Inc/qa-benchmarks-monorepo) |
-[Leaderboards](https://www.fab-ai.org/benchmarks)
+Read the papers on [linguistic knowledge](https://arxiv.org/abs/2611.34823) and
+[decodability](https://arxiv.org/abs/2612.11601), see the
+[leaderboards](https://www.fab-ai.org/benchmarks) and the
+[code](https://github.com/Fab-Inc/qa-benchmarks-monorepo), or try the
+[decodability checker](https://decodability-checker.idinsight.io/).
 
 ---
 

@@ -2,18 +2,23 @@
 
 ## 2026
 
-% TODO(Moritz): add the GlobalSouthAI @ NeurIPS 2026 best-paper entry here once
-% you confirm authorship and have the author list and a link:
-% "From Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili
-% Literacy" (with IDinsight). Show the award on the entry.
+### From Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili Literacy
+
+**Boos, M.**, Lelièvre, M., You, S., Dodge, E., Murray, T., Mwangi, E. N., Vasselli, J., & Garrod, O. G. B. (2026). From Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili Literacy. *GlobalSouthAI workshop at NeurIPS 2026*. **Best paper award.**
+
+Early readers need decodable text, which uses only the letter-sounds they have been taught so far, but it is scarce in Kiswahili and many other languages. AI-generated text could close this gap, if we can measure how good it is. We introduce a set of benchmarks for the skills that writing decodable text depends on: linguistic knowledge, decodability assessment, and decodable text generation. Joint work with IDinsight.
+
+[Workshop page](https://neurips.cc/virtual/2026/affinity-event/137769)
+
+---
 
 ### The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read?
 
-**Boos, M.**\*, You, S.\*, Vasselli, J., Dodge, E., Mwangi, E.\*, Lelièvre, M., Murray, T., & Garrod, O. G. B. (2026). The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read? *arXiv preprint arXiv:2612.11601*. \*Equal contribution.
+**Boos, M.**\*, Mwangi, E.\*, You, S.\*, Lelièvre, M., Vasselli, J., Murray, T., Dodge, E., & Garrod, O. G. B. (2026). The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read? *arXiv preprint arXiv:2612.11601*. \*Equal contribution.
 
-Writing decodable text for early readers means knowing which words a particular learner cannot sound out yet. This benchmark gives a model a text and a learner's phonics profile and asks for the words that learner cannot decode, scored against a deterministic rule set built with literacy experts. Across about 2,000 English and Kiswahili items, top cloud models score 94–99 (adjusted balanced accuracy), while models small enough to run on phones and tablets reach at most 35 in English and 43 in Kiswahili. Joint work with IDinsight.
+To generate decodable text, a model has to judge which words a given learner can and cannot yet read. We introduce a benchmark that measures this: given a text and what a learner has been taught, the model has to list every word the learner cannot yet decode. Across 991 English and 1,000 Kiswahili items, the best cloud models score between 94 and 99 (adjusted balanced accuracy, where 0 is chance and 100 is perfect), while models small enough to run on a phone or tablet reach at most 35 in English and 43 in Kiswahili. Joint work with IDinsight.
 
-[Preprint](https://arxiv.org/abs/2612.11601) | [Code](https://github.com/Fab-Inc/qa-benchmarks-monorepo/tree/main/packages/decodability) | [Interactive demo](https://decodability-checker.idinsight.io/)
+[Preprint](https://arxiv.org/abs/2612.11601) | [Code](https://github.com/Fab-Inc/qa-benchmarks-monorepo/tree/main/packages/decodability) | [Demo](https://decodability-checker.idinsight.io/)
 
 ---
 
@@ -21,7 +26,7 @@ Writing decodable text for early readers means knowing which words a particular 
 
 Lelièvre, M., Mackintosh, A., Andrews, D., Murray, T., **Boos, M.**, & Garrod, O. G. B. (2026). The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy? *arXiv preprint arXiv:2611.34823*.
 
-Before a model can help teach children to read a language, it has to know that language's structure. We test this for Kiswahili (135 items) and English (137 items) across about 120 models. Frontier models score above 90% in both languages, but smaller and cheaper models fall off sharply, more so in Kiswahili: models that run on mobile and tablet hardware average 47% in English and 24% in Kiswahili.
+Before language models can support early-grade literacy, they need to know how the language being taught works. We introduce the Linguistic Knowledge Benchmark, built from curriculum documents, teacher guides and pupil books, with 135 items in Kiswahili and 137 in English. Frontier models exceed 90% accuracy in both languages, but smaller models do much worse, particularly in Kiswahili: those that can run on a phone or tablet average 47% in English and 24% in Kiswahili.
 
 [Preprint](https://arxiv.org/abs/2611.34823) | [Code](https://github.com/Fab-Inc/qa-benchmarks-monorepo) | [Sample data](https://huggingface.co/collections/AI-for-Education/linguistic-knowledge-benchmark) | [Leaderboard](https://www.fab-ai.org/benchmarks?benchmarkType=foundational-literacy&benchmark=LK-sw&pageView=table&modelMode=default&dataset=&price=10&models=%5B%5D)
 
@@ -31,7 +36,7 @@ Before a model can help teach children to read a language, it has to know that l
 
 Garrod, O. G. B., Ince, R. A. A., Liu, M., Huti, M., **Boos, M.**, Waldock, A., Andrews, D., Alonso-Kropil, R., & Atherton, P. (2026). Edu-QuRating: Multi-Dimensional Educational Data Curation with Distilled Pairwise Judgements. *arXiv preprint arXiv:2609.09425*.
 
-Most educational data filters reduce a document's value to a single score. Edu-QuRating scores text on six educational criteria by distilling an LLM judge's pairwise preferences into small scoring models; the best one matches held-out judge preferences with 0.917 mean accuracy. We use the scores to filter pre-training data and as a reward signal in post-training.
+Filters for educational training data usually reduce educational value to a single score. We introduce Edu-QuRating, a pipeline that distils an LLM judge's pairwise preferences into models that score text on six educational criteria. The best of these models matches held-out judgements with a mean accuracy of 0.917, and we use the scores both to filter pre-training data and as a reward signal in post-training.
 
 [Preprint](https://arxiv.org/abs/2609.09425)
 

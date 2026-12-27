@@ -136,7 +136,11 @@ Cloud Platform, PyMC
 
 See [Publications](publications.md) for the full list.
 
-- **Boos, M.**\*, You, S.\*, Vasselli, J., Dodge, E., Mwangi, E.\*, et al.
+- **Boos, M.**, Lelièvre, M., You, S., Dodge, E., Murray, T., et al. (2026).
+  [From Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili
+  Literacy](https://neurips.cc/virtual/2026/affinity-event/137769).
+  *GlobalSouthAI workshop at NeurIPS 2026*. Best paper award.
+- **Boos, M.**\*, Mwangi, E.\*, You, S.\*, Lelièvre, M., Vasselli, J., et al.
   (2026). [The Decodability Assessment Benchmark: Can Language Models Identify
   the Words a Learner Cannot Yet Read?](https://arxiv.org/abs/2612.11601)
   *arXiv:2612.11601*. \*Equal contribution.
@@ -167,9 +171,10 @@ See [Publications](publications.md) for the full list.
 
 See [Projects](projects.md) for detail.
 
-- **[Benchmarks for early-grade literacy](projects.md)** (2026) — A ladder of
-  benchmarks, in English and Kiswahili, testing whether LLMs can write decodable
-  text for early readers; built with IDinsight.
+- **[Benchmarking LLMs on early-grade
+  literacy](https://www.fab-ai.org/benchmarks)** (2026) — Benchmark suite testing
+  whether LLMs can generate decodable text for early readers in English and
+  Kiswahili.
 - **[Evaluating educational materials with
   LLM-as-judge](https://content-curation-report.netlify.app/)** (2026) — Rubric
   methodology and results behind the Fab AI evaluation pipeline.
@@ -184,12 +189,8 @@ See [Projects](projects.md) for detail.
 
 ## Extras
 
-% TODO(Moritz): confirm you are an author on the best-paper paper; delete the
-% best-paper line if not.
-
-- **Best paper (2026)** — GlobalSouthAI workshop at NeurIPS 2026, for *From
-  Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili
-  Literacy*, with IDinsight.
+- **Best paper award (2026)** — Awarded at the GlobalSouthAI workshop at NeurIPS
+  2026 for our paper on benchmarking LLMs for Kiswahili literacy.
 - **Mentoring** — I mentored junior data scientists at the University of Sussex.
 - **Academic exchange grant (2019)** — Awarded for developing a deep learning
   model for automatic speech recognition incorporating neuronal data.
