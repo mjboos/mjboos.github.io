@@ -32,6 +32,26 @@ sd_hide_title: true
   </div>
 </div>
 
+## News
+
+:::{container} news
+- **Dec 2026** — Our paper [From Linguistic Knowledge to Decodable Text: A
+  Benchmark Ladder for Kiswahili Literacy](https://neurips.cc/virtual/2026/affinity-event/137769)
+  won best paper at the GlobalSouthAI workshop at NeurIPS 2026.
+- **Dec 2026** — New preprint:
+  [The Decodability Assessment Benchmark](https://arxiv.org/abs/2612.11601), on
+  whether LLMs can tell which words a learner cannot yet read.
+- **Nov 2026** — New preprint:
+  [The Linguistic Knowledge Benchmark](https://arxiv.org/abs/2611.34823), on
+  whether LLMs know the foundations of early-grade literacy in English and
+  Kiswahili.
+- **Sep 2026** — New preprint: [Edu-QuRating](https://arxiv.org/abs/2609.09425),
+  on scoring and filtering educational data for training language models.
+- **Feb 2026** — New preprint:
+  [Visual Reasoning Benchmark](https://arxiv.org/abs/2602.12196), on how
+  multimodal LLMs handle visual problems from primary education.
+:::
+
 ## Quick Links
 
 ::::{grid} 1 2 2 3
